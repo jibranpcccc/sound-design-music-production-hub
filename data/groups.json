@@ -1,5 +1,24 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-reddit-14",
+    "title": "r/Bitwig Next-Gen DAW",
+    "platform": "Reddit",
+    "category": "Bitwig Studio",
+    "memberCount": "26,000+ members",
+    "description": "Bitwig The Grid modular synthesis, polyphonic expression (MPE), and unified modulation.",
+    "joinUrl": "https://www.reddit.com/r/Bitwig/",
+    "tags": [
+      "bitwig",
+      "mpe",
+      "daw",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-reddit-13",
     "title": "r/Reaper Cockos DAW",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -888,24 +907,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-reddit-14",
-    "title": "r/Bitwig Next-Gen DAW",
-    "platform": "Reddit",
-    "category": "Bitwig Studio",
-    "memberCount": "26,000+ members",
-    "description": "Bitwig The Grid modular synthesis, polyphonic expression (MPE), and unified modulation.",
-    "joinUrl": "https://www.reddit.com/r/Bitwig/",
-    "tags": [
-      "bitwig",
-      "mpe",
-      "daw",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-reddit-15",
