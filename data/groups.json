@@ -1,5 +1,24 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-reddit-15",
+    "title": "r/audiophile High-Fidelity Audio",
+    "platform": "Reddit",
+    "category": "High-Fidelity Audio",
+    "memberCount": "1,100,000+ members",
+    "description": "DAC convertors, planar magnetic headphones, room acoustic treatment, and transparent amplification.",
+    "joinUrl": "https://www.reddit.com/r/audiophile/",
+    "tags": [
+      "audiophile",
+      "hifi",
+      "headphones",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-reddit-14",
     "title": "r/Bitwig Next-Gen DAW",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -907,24 +926,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-reddit-15",
-    "title": "r/audiophile High-Fidelity Audio",
-    "platform": "Reddit",
-    "category": "High-Fidelity Audio",
-    "memberCount": "1,100,000+ members",
-    "description": "DAC convertors, planar magnetic headphones, room acoustic treatment, and transparent amplification.",
-    "joinUrl": "https://www.reddit.com/r/audiophile/",
-    "tags": [
-      "audiophile",
-      "hifi",
-      "headphones",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-discord-16",
