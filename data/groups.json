@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-discord-16",
+    "title": "Music Production Global Discord",
+    "platform": "Discord",
+    "category": "Audio Production",
+    "memberCount": "72,000+ members",
+    "description": "Active Discord for producers sharing feedback, sample libraries, and plugin recommendations.",
+    "joinUrl": "https://discord.gg/musicproduction",
+    "tags": [
+      "music",
+      "production",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-reddit-15",
     "title": "r/audiophile High-Fidelity Audio",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -926,23 +944,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-discord-16",
-    "title": "Music Production Global Discord",
-    "platform": "Discord",
-    "category": "Audio Production",
-    "memberCount": "72,000+ members",
-    "description": "Active Discord for producers sharing feedback, sample libraries, and plugin recommendations.",
-    "joinUrl": "https://discord.gg/musicproduction",
-    "tags": [
-      "music",
-      "production",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-discord-17",
