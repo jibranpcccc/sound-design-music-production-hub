@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-discord-17",
+    "title": "Ableton Producers Guild Discord",
+    "platform": "Discord",
+    "category": "Ableton Live",
+    "memberCount": "58,000+ members",
+    "description": "Live production streams, project file exchanges, and Max for Live troubleshooting.",
+    "joinUrl": "https://discord.gg/ableton",
+    "tags": [
+      "ableton",
+      "daw",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-discord-16",
     "title": "Music Production Global Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -944,23 +962,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-discord-17",
-    "title": "Ableton Producers Guild Discord",
-    "platform": "Discord",
-    "category": "Ableton Live",
-    "memberCount": "58,000+ members",
-    "description": "Live production streams, project file exchanges, and Max for Live troubleshooting.",
-    "joinUrl": "https://discord.gg/ableton",
-    "tags": [
-      "ableton",
-      "daw",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-discord-18",
