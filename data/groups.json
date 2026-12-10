@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-discord-18",
+    "title": "FL Studio Official Discord",
+    "platform": "Discord",
+    "category": "FL Studio",
+    "memberCount": "65,000+ members",
+    "description": "Beat battles, vocal mixing channels, stock plugin challenges, and pattern automation tutorials.",
+    "joinUrl": "https://discord.gg/flstudio",
+    "tags": [
+      "flstudio",
+      "beats",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-discord-17",
     "title": "Ableton Producers Guild Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -962,23 +980,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-discord-18",
-    "title": "FL Studio Official Discord",
-    "platform": "Discord",
-    "category": "FL Studio",
-    "memberCount": "65,000+ members",
-    "description": "Beat battles, vocal mixing channels, stock plugin challenges, and pattern automation tutorials.",
-    "joinUrl": "https://discord.gg/flstudio",
-    "tags": [
-      "flstudio",
-      "beats",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-discord-19",
