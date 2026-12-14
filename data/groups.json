@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-discord-19",
+    "title": "Modular Synth Enthusiasts Discord",
+    "platform": "Discord",
+    "category": "Hardware & Eurorack",
+    "memberCount": "32,000+ members",
+    "description": "Patch notes, DIY module soldering, oscillator comparisons, and generative ambient streams.",
+    "joinUrl": "https://discord.gg/modular",
+    "tags": [
+      "modular",
+      "synths",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-discord-18",
     "title": "FL Studio Official Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -980,23 +998,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-discord-19",
-    "title": "Modular Synth Enthusiasts Discord",
-    "platform": "Discord",
-    "category": "Hardware & Eurorack",
-    "memberCount": "32,000+ members",
-    "description": "Patch notes, DIY module soldering, oscillator comparisons, and generative ambient streams.",
-    "joinUrl": "https://discord.gg/modular",
-    "tags": [
-      "modular",
-      "synths",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-discord-20",
