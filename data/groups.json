@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-discord-20",
+    "title": "Sound Design & Audio Engineering Guild",
+    "platform": "Discord",
+    "category": "Mix & Master",
+    "memberCount": "44,000+ members",
+    "description": "Mix critique channels, reference track comparisons, and monitoring acoustic discussions.",
+    "joinUrl": "https://discord.gg/sounddesign",
+    "tags": [
+      "audio",
+      "mastering",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-discord-19",
     "title": "Modular Synth Enthusiasts Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -998,23 +1016,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-discord-20",
-    "title": "Sound Design & Audio Engineering Guild",
-    "platform": "Discord",
-    "category": "Mix & Master",
-    "memberCount": "44,000+ members",
-    "description": "Mix critique channels, reference track comparisons, and monitoring acoustic discussions.",
-    "joinUrl": "https://discord.gg/sounddesign",
-    "tags": [
-      "audio",
-      "mastering",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-discord-21",
