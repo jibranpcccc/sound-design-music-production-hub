@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-telegram-24",
+    "title": "Sound Design Masters Telegram",
+    "platform": "Telegram",
+    "category": "Synthesis News",
+    "memberCount": "35,000+ members",
+    "description": "Serum and Vital presets, wavetable distributions, and cinematic foley sample links.",
+    "joinUrl": "https://t.me/sounddesign",
+    "tags": [
+      "sound-design",
+      "presets",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-telegram-23",
     "title": "Music Producers Daily Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -1070,23 +1088,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-telegram-24",
-    "title": "Sound Design Masters Telegram",
-    "platform": "Telegram",
-    "category": "Synthesis News",
-    "memberCount": "35,000+ members",
-    "description": "Serum and Vital presets, wavetable distributions, and cinematic foley sample links.",
-    "joinUrl": "https://t.me/sounddesign",
-    "tags": [
-      "sound-design",
-      "presets",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-telegram-25",
