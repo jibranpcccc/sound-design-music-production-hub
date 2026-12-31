@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-telegram-26",
+    "title": "FL Studio Power Users Telegram",
+    "platform": "Telegram",
+    "category": "Beatmaking Tips",
+    "memberCount": "31,000+ members",
+    "description": "MIDI chord progression packs, mixer routing presets, and beat production walkthroughs.",
+    "joinUrl": "https://t.me/flstudio",
+    "tags": [
+      "flstudio",
+      "tips",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-telegram-25",
     "title": "Ableton Workflow Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1106,23 +1124,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-telegram-26",
-    "title": "FL Studio Power Users Telegram",
-    "platform": "Telegram",
-    "category": "Beatmaking Tips",
-    "memberCount": "31,000+ members",
-    "description": "MIDI chord progression packs, mixer routing presets, and beat production walkthroughs.",
-    "joinUrl": "https://t.me/flstudio",
-    "tags": [
-      "flstudio",
-      "tips",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-forum-27",
