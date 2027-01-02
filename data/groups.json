@@ -1,5 +1,23 @@
 [
   {
+    "id": "electronic-music-production-synthesizer-hub-forum-27",
+    "title": "Gearspace Pro Audio Forum",
+    "platform": "Forum",
+    "category": "High-End Audio",
+    "memberCount": "420,000+ members",
+    "description": "The authoritative industry forum for microphone shootouts, outboard gear reviews, and mixing debates.",
+    "joinUrl": "https://gearspace.com/board/",
+    "tags": [
+      "gearspace",
+      "hardware",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "electronic-music-production-synthesizer-hub-telegram-26",
     "title": "FL Studio Power Users Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1124,23 +1142,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "electronic-music-production-synthesizer-hub-forum-27",
-    "title": "Gearspace Pro Audio Forum",
-    "platform": "Forum",
-    "category": "High-End Audio",
-    "memberCount": "420,000+ members",
-    "description": "The authoritative industry forum for microphone shootouts, outboard gear reviews, and mixing debates.",
-    "joinUrl": "https://gearspace.com/board/",
-    "tags": [
-      "gearspace",
-      "hardware",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "electronic-music-production-synthesizer-hub-forum-28",
